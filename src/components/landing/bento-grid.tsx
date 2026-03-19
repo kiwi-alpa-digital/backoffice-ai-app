@@ -99,7 +99,7 @@ export function BentoFeatures() {
 
       <div className="container mx-auto px-4 relative z-10">
         <div className="text-center mb-16">
-          <span className="inline-block text-sm font-medium text-blue-400 mb-4 tracking-wider uppercase">Por qué Backoffice AI</span>
+          <span className="inline-block text-sm font-medium text-blue-400 mb-4 tracking-wider uppercase">Por qué Fia</span>
           <h2 className="text-4xl md:text-5xl font-bold tracking-tight mb-4 text-white">
             Hecho para el autónomo <span className="shimmer-text">español</span>
           </h2>

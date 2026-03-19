@@ -11,6 +11,7 @@ import { TestimonialsSection } from "@/components/landing/testimonials-section";
 import { StepsSection } from "@/components/landing/steps-section";
 import { FinalCTA } from "@/components/landing/final-cta";
 import { Navbar } from "@/components/landing/navbar";
+import { VideoDemoSection } from "@/components/landing/video-demo-section";
 
 // ─── AnimatedOrbs ─────────────────────────────────────────────────────────────
 function AnimatedOrbs() {
@@ -185,6 +186,9 @@ export default function Home() {
       {/* Hero */}
       <Hero onOpenModal={() => setModalOpen(true)} />
 
+      {/* Video demo */}
+      <VideoDemoSection />
+
       {/* How it works */}
       <StepsSection />
 
@@ -222,11 +226,11 @@ export default function Home() {
       {/* Footer */}
       <footer className="py-8 border-t border-white/[0.06]">
         <div className="container mx-auto px-4 flex flex-col md:flex-row items-center justify-between gap-4">
-          <div className="text-gray-600 text-sm">© 2026 Backoffice AI. Para autónomos españoles.</div>
+          <div className="text-gray-600 text-sm">© 2026 Fia. Para autónomos españoles.</div>
           <div className="flex gap-6">
-            <a href="#" className="text-gray-600 hover:text-white transition text-sm">Privacidad</a>
-            <a href="#" className="text-gray-600 hover:text-white transition text-sm">Términos</a>
-            <a href="#" className="text-gray-600 hover:text-white transition text-sm">Contacto</a>
+            <a href="/privacidad" className="text-gray-600 hover:text-white transition text-sm">Privacidad</a>
+            <a href="/terminos" className="text-gray-600 hover:text-white transition text-sm">Términos</a>
+            <a href="/contacto" className="text-gray-600 hover:text-white transition text-sm">Contacto</a>
           </div>
         </div>
       </footer>

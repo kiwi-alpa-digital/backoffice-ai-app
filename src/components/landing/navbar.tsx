@@ -57,7 +57,7 @@ export function Navbar({ onOpenModal }: { onOpenModal: () => void }) {
               <circle cx="13" cy="10" r="1.5" fill="white" />
             </svg>
           </div>
-          <span className="text-base font-bold text-white tracking-tight">Backoffice AI</span>
+          <span className="text-base font-bold text-white tracking-tight">Fia</span>
         </motion.div>
 
         {/* Desktop nav */}
@@ -178,7 +178,7 @@ export function Navbar({ onOpenModal }: { onOpenModal: () => void }) {
                   <circle cx="13" cy="10" r="1.5" fill="white" />
                 </svg>
               </div>
-              <span className="text-sm font-semibold text-gray-400">Backoffice AI</span>
+              <span className="text-sm font-semibold text-gray-400">Fia</span>
             </div>
           </motion.div>
         )}

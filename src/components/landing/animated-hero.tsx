@@ -63,7 +63,7 @@ export function Hero({ onOpenModal }: { onOpenModal: () => void }) {
       <div
         className="absolute inset-0 bg-cover bg-center"
         style={{
-          backgroundImage: "url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1920&q=80')",
+          backgroundImage: "url('https://images.unsplash.com/photo-1497366216548-37526070297c?w=1920&q=80')",
         }}
       >
         {/* Layered gradients */}
